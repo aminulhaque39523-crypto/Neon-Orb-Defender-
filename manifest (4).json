@@ -1,0 +1,14 @@
+{
+  "background_color": "#1e656d",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Neon Orb Defender",
+  "orientation": "any",
+  "scope": "/Neon-Orb-Defender-/",
+  "short_name": "Neon Orb Defender",
+  "start_url": "/Neon-Orb-Defender-/",
+  "theme_color": "#722275",
+  "id": "Neon Orb Defender",
+  "description": "Fast-paced neon arcade shooter game featuring classic arcade action, character profiles, missions, and an in-game shop",
+  "lang": "en"
+}
