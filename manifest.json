@@ -1,0 +1,13 @@
+{
+  "background_color": "#105a66",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Neon Orb Defender",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Neon Orb Defender",
+  "start_url": "/",
+  "theme_color": "#3a2573",
+  "description": "Classic arcade neon orb defender game with characters, shop, and arena.",
+  "id": "/Neon-Orb-Defender-/"
+}
